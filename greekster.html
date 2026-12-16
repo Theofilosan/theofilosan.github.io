@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080a12">
+    <meta name="description" content="Greekster is a browser party game about placing Greek songs on a timeline, with a phone for the DJ and an optional TV board.">
+    <title>Greekster | Theofylaktos Anastasiadis</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080a12'/%3E%3Ctext x='7' y='45' font-family='monospace' font-size='36' font-weight='bold' fill='%238df3c0'%3E%3E_%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <nav class="nav-shell" aria-label="Main navigation">
+            <a class="wordmark" href="index.html" aria-label="Theofylaktos Anastasiadis, home"><span class="wordmark-icon" aria-hidden="true">&gt;_</span> TA<span class="wordmark-dot">.</span></a>
+            <div class="nav-links">
+                <a href="index.html#about">About</a><a href="index.html#experience">Experience</a><a href="index.html#projects">Projects</a><a href="index.html#work">Work</a><a href="#contact" class="nav-contact">Contact <span aria-hidden="true">↗</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="project-page">
+        <section class="project-intro content-section">
+            <div class="page-width project-layout">
+                <div>
+                    <a class="project-back" href="index.html#projects"><span aria-hidden="true">←</span> All projects</a>
+                    <p class="section-index">LEVEL 05 / PROJECTS / 03</p>
+                    <h1 class="hero-title">Greekster</h1>
+                    <p class="hero-statement">A party game for Greek music. Listen to a clip, guess where it belongs on your timeline, and keep the card if you get it right.</p>
+                    <a class="cta-button" href="https://greekster.onrender.com/">Play Greekster <span aria-hidden="true">↗</span></a>
+                    <p class="project-caption">The demo may take a moment to start.</p>
+                </div>
+                <figure class="project-example skill-card">
+                    <span class="card-number">EXAMPLE ROUND</span>
+                    <h2>Where does it go?</h2>
+                    <ol class="project-timeline" aria-label="Example timeline from oldest to newest">
+                        <li>1987</li><li class="project-gap" aria-label="Guess slot">?</li><li>2004</li>
+                    </ol>
+                    <figcaption>Place the mystery track between the years, or choose a spot before or after them in the game.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="content-section page-width" aria-labelledby="project-notes">
+            <div class="section-intro">
+                <p class="section-index">PROJECT NOTES</p>
+                <h2 id="project-notes">One phone. <span class="muted-heading">A shared board.</span></h2>
+            </div>
+            <div class="skills-grid project-notes">
+                <article class="skill-card"><span class="card-number" aria-hidden="true">01</span><h3>The problem</h3><p>Everyone should be able to see the score and timeline without seeing the DJ's player, which can give away the song.</p></article>
+                <article class="skill-card"><span class="card-number" aria-hidden="true">02</span><h3>What it does</h3><p>The phone plays clips and controls the round. An optional TV board shows whose turn it is, the score, and the active timeline. A QR code connects the phone to the board.</p></article>
+                <article class="skill-card"><span class="card-number" aria-hidden="true">03</span><h3>How it works</h3><p>A small Node.js server sends board updates with server-sent events. The game runs in the browser and uses the embedded YouTube player for clips.</p></article>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer-section"><div class="page-width footer-inner"><p class="section-index">LEVEL 08 / CONTACT</p><h2>Have a challenge in mind?<br><span>Let's talk.</span></h2><a class="cta-button" href="mailto:theofilosan@gmail.com">Email me <span aria-hidden="true">↗</span></a><div class="footer-bottom"><span>THEOFYLAKTOS ANASTASIADIS</span><a href="https://www.linkedin.com/in/theophilos-anastasiadis" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="#main">Back to top ↑</a></div></div></footer>
+</body>
+</html>
